@@ -1,0 +1,105 @@
+.about {
+    padding-top: 92rem;
+
+    @include media(850) {
+        padding-top: 70rem;
+    }
+
+    &-container {
+        position: relative;
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+
+        @include media(850) {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 12rem;
+        }
+    }
+
+    &-icon {
+        position: absolute;
+        width: 289rem;
+        right: -134rem;
+        bottom: -151rem;
+        z-index: 1;
+
+        @include media(850) {
+            width: 152rem;
+            bottom: -42.5rem;
+            right: -72rem;
+        }
+    }
+
+    &-card {
+        position: relative;
+        z-index: 1;
+        padding: 38rem 58rem;
+
+        @include media(850) {
+            padding: 0;
+            max-width: 400rem;
+            width: 100%;
+        }
+
+        img {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: -1;
+            filter: drop-shadow(0 4px 90px 0 rgba(244, 30, 86, 0.1));
+            
+            @include media(850) {
+                display: none;
+                position: static;
+            }
+
+            &.sm {
+                display: none;
+
+                @include media(850) {
+                    display: block;
+                }
+            }
+        }
+
+        &__text {
+            @include media(850) {
+                position: absolute;
+                top: 50%;
+                left: 27rem;
+                transform: translateY(-50%);
+                width: calc(100% - 54rem);
+            }
+        }
+
+        h3 {
+            font-size: 32rem;
+            letter-spacing: -0.01em;
+            color: #fff;
+            margin-bottom: 12rem;
+
+            @include media(850) {
+                font-size: 24rem;
+            }
+        }
+
+        p {
+            font-weight: 200;
+            font-size: 22rem;
+            letter-spacing: -0.01em;
+            color: #fff;
+
+            @include media(850) {
+                font-size: 18rem;
+            }
+            
+            span {
+                font-weight: 500;
+                display: inline;
+            }
+        }
+    }
+}

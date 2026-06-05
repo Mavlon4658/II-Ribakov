@@ -1,0 +1,172 @@
+.creator {
+    padding-top: 126rem;
+    
+    @include media(850) {
+        padding-top: 70rem;
+    }
+
+    &-container {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 32rem;
+        position: relative;
+    }
+
+    h2 {
+        font-weight: 800;
+        font-size: 67rem;
+        color: #c20e0f;
+        padding-bottom: 20rem;
+        position: relative;
+        
+        @include media(850) {
+            font-size: 38rem;
+        }
+        
+        &::before {
+            content: "";
+            width: 100%;
+            max-width: 471rem;
+            height: 2rem;
+            background: #c20e0f;
+            position: absolute;
+            left: 0;
+            bottom: 0;
+        }
+    }
+
+    &-card {
+        position: absolute;
+        top: 50%;
+        right: 0;
+        transform: translateY(-50%);
+        width: 642rem;
+
+        @include media(850) {
+            position: relative;
+            transform: translateY(0);
+            top: auto;
+            max-width: 450rem;
+            width: 100%;
+            margin-bottom: -12rem;
+        }
+
+        &__text {
+            position: absolute;
+            top: 56rem;
+            left: 26rem;
+
+            @include media(850) {
+                left: 14rem;
+                top: 30rem;
+            }
+
+            h3 {
+                font-weight: 400;
+                font-size: 68rem;
+                line-height: 100%;
+                letter-spacing: -0.06em;
+                color: #c20e0f;
+                max-width: 305rem;
+                margin-bottom: 29rem;
+
+                @include media(850) {
+                    font-size: 37rem;
+                    max-width: 166rem;
+                    margin-bottom: 16rem;
+                }
+            }
+
+            p {
+                font-weight: 300;
+                font-size: 36rem;
+                letter-spacing: -0.06em;
+                color: rgba(0, 0, 0, 0.8);
+                max-width: 249rem;
+
+                @include media(850) {
+                    font-size: 19rem;
+                    max-width: 136rem;
+                }
+            }
+        }
+
+        img {
+            width: 100%;
+        }
+    }
+
+    .text-1 {
+        max-width: 789rem;
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        gap: 34rem;
+
+        @include media(850) {
+            gap: 19rem;
+        }
+
+        li {
+            font-weight: 300;
+            font-size: 28rem;
+            color: rgba(0, 0, 0, 0.8);
+
+            @include media(850) {
+                font-size: 16rem;
+            }
+        }
+    }
+
+    .text-2 {
+        max-width: 828rem;
+        width: 100%;
+        border: 3rem solid #c20e0f;
+        border-radius: 28rem;
+        padding: 17rem;
+        
+        h3 {
+            font-size: 32rem;
+            line-height: 130%;
+            letter-spacing: -0.03em;
+
+            @include media(850) {
+                font-size: 18rem;
+            }
+        }
+
+        li {
+            font-weight: 400;
+            font-size: 28rem;
+            line-height: 151%;
+            color: #626262;
+
+            @include media(850) {
+                font-size: 18rem;
+            }
+        }
+    }
+
+    .link {
+        display: flex;
+        align-items: center;
+        gap: 14rem;
+
+        span {
+            font-weight: 600;
+            font-size: 36rem;
+            text-decoration: underline;
+            text-decoration-skip-ink: none;
+            color: #c20e0f;
+
+            @include media(850) {
+                font-size: 32rem;
+            }
+        }
+
+        img {
+            width: 32rem;
+        }
+    }
+}

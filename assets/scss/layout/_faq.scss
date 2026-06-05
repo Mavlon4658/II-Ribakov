@@ -1,0 +1,127 @@
+.faq {
+    padding: 120rem 0;
+
+    @include media(850) {
+        padding: 70rem 0;
+    }
+
+    &-container {
+        display: flex;
+        align-items: flex-start;
+        justify-content: space-between;
+        gap: 40rem;
+
+        @include media(850) {
+            flex-direction: column;
+            align-items: center;
+        }
+    }
+
+    h2 {
+        font-weight: 600;
+        font-size: 52rem;
+        text-transform: uppercase;
+        color: #c20e0f;
+
+        @include media(850) {
+            font-size: 38rem;
+            line-height: 46rem;
+        }
+    }
+
+    &-content {
+        max-width: 1224rem;
+        width: 100%;
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 24rem;
+
+        @include media(850) {
+            grid-template-columns: repeat(1, 1fr);
+            gap: 12rem;
+        }
+
+        &__item {
+            display: flex;
+            flex-direction: column;
+            gap: 24rem;
+
+            @include media(850) {
+                gap: 12rem;
+            }
+        }
+    }
+
+    .accordion {
+        background: #070707;
+        border-radius: 10rem;
+        width: 100%;
+
+        &-btn {
+            padding: 17rem 22rem 17rem 18rem;
+            display: flex;
+            align-items: flex-start;
+            justify-content: space-between;
+            font-weight: 700;
+            font-size: 32rem;
+            color: #fff;
+            gap: 40rem;
+            cursor: pointer;
+            user-select: none;
+
+            @include media(850) {
+                font-size: 22rem;
+                gap: 20rem;
+                padding: 12rem 0 12rem 11rem;
+            }
+
+            span {
+                max-width: 400rem;
+                width: 100%;
+            }
+
+            img {
+                width: 42rem;
+                flex-shrink: 0;
+                margin-top: 11rem;
+            }
+        }
+
+        &-body {
+            padding: 22rem 18rem 9rem;
+            border-top: 1rem solid rgba(255, 255, 255, 0.1);
+
+            @include media(850) {
+                padding: 12rem 10rem 17rem;
+            }
+
+            &__wrap {
+                max-height: 0;
+                overflow: hidden;
+                transition: max-height 0.3s ease-in-out;
+            }
+
+            li {
+                font-weight: 300;
+                font-size: 24rem;
+                color: #fff;
+                padding-left: 12rem;
+                position: relative;
+
+                @include media(850) {
+                    font-size: 16rem;
+                }
+
+                &::before {
+                    content: "";
+                    width: 6rem;
+                    height: 6rem;
+                    background: #c20e0f;
+                    position: absolute;
+                    top: 9.6rem;
+                    left: 0;
+                }
+            }
+        }
+    }
+}

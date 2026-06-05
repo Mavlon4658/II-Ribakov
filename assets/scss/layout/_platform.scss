@@ -1,0 +1,148 @@
+.platform {
+    background: #070707;
+    position: relative;
+    z-index: 1;
+
+    .bg {
+        &-1 {
+            position: absolute;
+            top: 0;
+            left: 0;
+            z-index: -1;
+            width: 146rem;
+
+            @include media(850) {
+                width: 84rem;
+            }
+        }
+
+        &-2 {
+            position: absolute;
+            bottom: 0;
+            right: 0;
+            z-index: 1;
+            width: 1166rem;
+            min-width: 1166rem;
+
+            @include media(850) {
+                width: 423rem;
+                min-width: 423rem;
+                display: none;
+            }
+
+            &.sm {
+                display: none;
+
+                @include media(850) {
+                    display: block;
+                }
+            }
+        }
+    }
+
+    &-container {
+        padding: 60rem 0;
+
+        @include media(850) {
+            padding: 40rem 0 149rem;
+        }
+    }
+
+    h2 {
+        font-weight: 600;
+        font-size: 76rem;
+        letter-spacing: 0.01em;
+        text-transform: uppercase;
+        text-align: center;
+        color: #fff;
+        margin-bottom: 95rem;
+
+        @include media(850) {
+            font-size: 43rem;
+            margin-bottom: 40rem;
+        }
+    }
+
+    &-list {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 48rem;
+        margin-bottom: 84rem;
+
+        @include media(850) {
+            display: flex;
+            flex-direction: column;
+            gap: 24rem;
+            margin-bottom: 40rem;
+        }
+    }
+    
+    &-card {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 32rem 98rem 55rem 40rem;
+        border: 1rem solid rgba(255, 255, 255, 0.26);
+        border-radius: 32rem;
+
+        @include media(850) {
+            order: 2;
+            padding: 24rem 12rem;
+            width: 100%;
+        }
+
+        &:nth-child(2) {
+            backdrop-filter: blur(13rem);
+            background: #c20e0f;
+
+            @include media(850) {
+                order: 1;
+            }
+        }
+        
+        &:nth-child(3) {
+            backdrop-filter: blur(13rem);
+            background: #c20e0f;
+        }
+    
+        .icon {
+            width: 80rem;
+
+            @include media(850) {
+                width: 32rem;
+            }
+        }
+    
+        h3 {
+            font-size: 36rem;
+            line-height: 130%;
+            color: #fff;
+            margin: 24rem 0 16rem;
+
+            @include media(850) {
+                font-size: 22rem;
+                margin: 12rem 0 16rem;
+            }
+        }
+    
+        p {
+            font-family: $font-manrope;
+            font-size: 22rem;
+            line-height: 150%;
+            color: #f9f9f9;
+
+            @include media(850) {
+                font-size: 16rem;
+            }
+        }
+    }
+
+    .btn-main {
+        width: 350rem;
+        margin: 0 auto;
+
+        @include media(450) {
+            width: 100%;
+        }
+    }
+}

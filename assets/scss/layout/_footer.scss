@@ -1,0 +1,96 @@
+.footer {
+    background: #c20e0f;
+    border-top: 3rem solid #000;
+    padding: 60rem 0;
+
+    @include media(850) {
+        padding: 40rem 0 60rem;
+        border-width: 2rem;
+    }
+    
+    &-container {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 38rem;
+    }
+
+    &-head {
+        width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+
+        @include media(850) {
+            flex-direction: column;
+        }
+    }
+
+    &-left {
+        @include media(850) {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            gap: 20rem;
+        }
+
+        p, a {
+            font-family: $font-lato;
+            font-weight: 300;
+            font-size: 18rem;
+            color: #fff;
+
+            @include media(850) {
+                font-size: 14rem;
+            }
+        }
+    }
+
+    &-right {
+        @include media(850) {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        li {
+            font-family: $font-lato;
+            font-weight: 300;
+            font-size: 18rem;
+            text-align: right;
+            color: #fff;
+
+            @include media(850) {
+                font-size: 14rem;
+                text-align: center;
+            }
+        }
+    }
+
+    &-navs {
+        display: flex;
+        align-items: center;
+        gap: 80rem;
+
+        @include media(850) {
+            flex-direction: column;
+            gap: 24rem;
+        }
+
+        a {
+            font-family: $font-lato;
+            font-size: 22rem;
+            text-align: center;
+            color: #fff;
+        }
+    }
+
+    &-text {
+        font-family: $font-lato;
+        font-weight: 300;
+        font-size: 20rem;
+        text-align: center;
+        color: #fff;
+    }
+}
